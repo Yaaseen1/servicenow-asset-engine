@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="2f681118c389db501404fa0ed4013178" label="Software Policy" max_length="40" name="x_1839598_automa_0_software_policy" type="collection">
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Policy" max_length="40" name="policy" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Ignored" value="ignored"/>
+                <element inactive_on_update="false" label="Blocked" value="blocked"/>
+                <element inactive_on_update="false" label="Approved" value="approved"/>
+            </choice>
+        </element>
+        <element label="Notes" max_length="225" name="notes" type="string"/>
+        <element label="Software Name" max_length="100" name="software_name" type="string"/>
+    </element>
+</database>

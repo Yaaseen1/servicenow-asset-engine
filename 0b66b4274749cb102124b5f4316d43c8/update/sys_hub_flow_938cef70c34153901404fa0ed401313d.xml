@@ -1,0 +1,948 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=1109000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>30000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>aale__process_discovered_software</internal_name>
+        <label_cache>[{"name":"undefined","usedInstances":{"58f6615f-a63a-432b-85f6-698f24ebf241":[null],"862d1022-61a9-4e13-8786-3230f13d9442":[null]}},{"name":"trigger.current.installed_on","label":"Trigger - Record Created➛Software Instance Record➛Installed on","reference":"cmdb_ci","reference_display":"Configuration Item","type":"reference","base_type":"reference","parent_table_name":"cmdb_software_instance","column_name":"installed_on","usedInstances":{"58f6615f-a63a-432b-85f6-698f24ebf241":[null]}},{"name":"trigger.current.installed_on.name","label":"Trigger - Record Created➛Software Instance Record➛Installed on➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"cmdb_ci","column_name":"name","usedInstances":{"58f6615f-a63a-432b-85f6-698f24ebf241":[null,"conditions"],"862d1022-61a9-4e13-8786-3230f13d9442":[null,"conditions"]}},{"name":"58f6615f-a63a-432b-85f6-698f24ebf241.Count","label":"1 - Look Up Records➛Count","reference_display":"Count","type":"integer","base_type":"integer","usedInstances":{"1025f3ae-53a1-4c0b-8c70-04d2c8d5efb4":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"trigger.current.name","label":"Trigger - Record Created➛Software Instance Record➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"cmdb_software_instance","column_name":"name","usedInstances":{"c40c369c-e668-4a18-b92f-a4af29a0cf32":["software_name"]}},{"name":"c40c369c-e668-4a18-b92f-a4af29a0cf32.should_flag","label":"3 - Evaluate Software Policy➛should_flag","reference_display":"should_flag","type":"boolean","base_type":"boolean","usedInstances":{"9edcdad7-eab1-4901-a49f-e384ae7d9a53":["condition"]},"attributes":{"uiTypeLabel":"True/False","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"boolean","uiUniqueId":"c2c9d623-9478-4650-b9ab-1eee4c0ce744"}}]</label_cache>
+        <master_snapshot>d2c0b3f8c34153901404fa0ed4013186</master_snapshot>
+        <master_snapshot_digest/>
+        <name>AALE - Process Discovered Software</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>b6c0b3f8c34153901404fa0ed40131f7</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 03:35:12</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>938cef70c34153901404fa0ed401313d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>AALE - Process Discovered Software</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Automated Asset Lifecycle Engine" source="x_1839598_automa_0">0b66b4274749cb102124b5f4316d43c8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Automated Asset Lifecycle Engine">0b66b4274749cb102124b5f4316d43c8</sys_scope>
+        <sys_update_name>sys_hub_flow_938cef70c34153901404fa0ed401313d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 03:34:10</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=938cef70c34153901404fa0ed401313d"/>
+    <sys_variable_value action="delete_multiple" query="document_key=938cef70c34153901404fa0ed401313d"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="cmdb_software_instance">installed_on.discovery_source=ServiceNow<item display_value="ServiceNow" endquery="false" field="installed_on.discovery_source" goto="false" newquery="false" operator="=" or="false" value="ServiceNow"/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>false</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 03:53:43</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>b6c0b3f8c34153901404fa0ed40131f7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Automated Asset Lifecycle Engine">0b66b4274749cb102124b5f4316d43c8</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 03:53:43</sys_updated_on>
+        <table>cmdb_software_instance</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>938cef70c34153901404fa0ed401313d</identifier>
+        <identifier_type>flow</identifier_type>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 03:53:43</sys_created_on>
+        <sys_id>fec0b3f8c34153901404fa0ed40131f8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 03:53:43</sys_updated_on>
+        <trigger display_value="">b6c0b3f8c34153901404fa0ed40131f7</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=938cef70c34153901404fa0ed401313d^sys_idNOT INfec0b3f8c34153901404fa0ed40131f8"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=938cef70c34153901404fa0ed401313d"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=938cef70c34153901404fa0ed401313d^sys_idNOT INab8cef70c34153901404fa0ed40131d7"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>938cef70c34153901404fa0ed401313d</id>
+        <name>AALE - Process Discovered Software</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 03:35:12</sys_created_on>
+        <sys_id>ab8cef70c34153901404fa0ed40131d7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 03:35:12</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=ab8cef70c34153901404fa0ed40131d7"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=938cef70c34153901404fa0ed401313d^sys_idNOT IN10bc27b0c34153901404fa0ed401318e,10bc27b0c34153901404fa0ed40131e6"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="AALE - Process Discovered Software">938cef70c34153901404fa0ed401313d</model>
+        <model_id>938cef70c34153901404fa0ed401313d</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_938cef70c34153901404fa0ed401313d</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 03:35:48</sys_created_on>
+        <sys_id>10bc27b0c34153901404fa0ed401318e</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Automated Asset Lifecycle Engine">0b66b4274749cb102124b5f4316d43c8</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 03:53:40</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=10bc27b0c34153901404fa0ed401318e"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="AALE - Process Discovered Software">938cef70c34153901404fa0ed401313d</model>
+        <model_id>938cef70c34153901404fa0ed401313d</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_938cef70c34153901404fa0ed401313d</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 03:35:48</sys_created_on>
+        <sys_id>10bc27b0c34153901404fa0ed40131e6</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Automated Asset Lifecycle Engine">0b66b4274749cb102124b5f4316d43c8</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 03:53:40</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=10bc27b0c34153901404fa0ed40131e6"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=938cef70c34153901404fa0ed401313d"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=938cef70c34153901404fa0ed401313d"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=938cef70c34153901404fa0ed401313d^sys_idNOT IN05ec6fb0c34153901404fa0ed4013120"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="AALE - Process Discovered Software">938cef70c34153901404fa0ed401313d</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 03:36:40</sys_created_on>
+        <sys_id>05ec6fb0c34153901404fa0ed4013120</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 03:53:40</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VYXW/iOBT9K1GedqXOKh9QSt9maUdbqdtKwOw+dKvIia8hWmMziZMOO+p/3+t8QEgChQKd9qUqtrHPPT733Gsefpic+MDNS3NMfA7mmRkKBZEgfLyYAw4rPewJMtNzMyIoUTJamJcqSuDMZJGcjWE250ThYkZ4jIMyohCZl/aZmRKewGgR31DcCb+fbVPsaRbT+DmYUd+LJVNPJAIvFLEiItALaBjj1ou/inWjYolxs1oSTENOIxDm5cPjmTknER6h9PE/alMK4/HWgjXu8qhCjS5gAek7YAWu7TqOZTkXHds/d33boS4By8J1daZq0agWwlZUwHcFggJdstTgMgJC7wVfLFdM8Spy3qbA5/l/M/I9Dv/Dcy4s/Q0GGF8A+dzyo1fwlg8HUxkGcD9XoRT5SI44n5Q8mYm7PBLNODCScFUyjiNJjPvBXIPXcApsbDSVT8PywC+hyOIsJrkMCF9+IkpFoZ8oiPWlsJDj9Xg5S7FMogz98HpwP7zy/v48HvxxPfSG16Px8GYwvr4yn7O4vG+J3jFHWGDx8nCelzL5EgLXV1lwHwdROFefAxWmpTafz1Z6H0hBw4yThuaDcipe13wZ+zbRW9ZG2QeVE0vpZ2LnHChG8xvGEcgUokVBzD+JZbl0BFGKF3gnn14t90E1oEzu5+eEUCAb5O6zityrRLVEolo4q5KxTfjFyH7K71jWT9J+4Xmvlf5MUuBXq+1MnJxMMBlCMU+U5u2JCBV7SnqEUq/CqF6KmF7KhTy2ZkK8nAxRInALb3lXzZTIiFwyehvGGMADpvMIviX5NXxCl2MledkJuJzdFicME2FIvGP8YwRJhNwpo3ROdjMjk4Jy3JBDoCp6YV/j6qc/wzgOxaQSxCYMGWcNCMvTUYZGGXAOJT4Qy+Mx3aJ5JWmN21p1fL07lHebOYNtM+YDc6ye9gXbcn1mWz2rSxh1LStwKs7QhLgRu6rJ6MQOsZ8/xJmU+Q5KrV9BEYZVzaWdZJaua7SkQ0uosKHBcaDZR4LmaGg1O3X38tOlbPPhq3X1bgvtyC0IoaluHumutqoX7OCfjMsntPLDvdMnwb+TSCaC1t1LH2GEwlitMH4p6Pz1dD7KZATb8ayveE8OurqUUtZELE7mnS6z/T50wELLdNEt/W6/7wfEYax33gPHrnnnClwr4g/mmS+IM21T9yb/bBVW2qbHPZzzAIANF90b4OH+WQi31T3zuY/hk09TEB5CjTyunbBhlxMeUijnjusGjaPTVf4fyxFui6D06eyiH3TtXi/o4QsL/YB1wCd2x+mSfu/cvejW/KABbxt01cLWG7+74kWcQdrgFV/zqff1+8MpRR2DUrqYHdwBCGyesy1Ifmal7Or7MjIHkpFxJ8Wnm9U6YwRYTbNX+YlagV1A6Ws33hSVL9W00Zogkt9xfA2Jbng3cPbu3n41RaXrsZ7o7Qedi26fue1+xfptfrWCuBn8B+pkdsyvdGOmtrU0u+ZH2ppmG3uQV0i8JqNqc7KlezoWKfbRSXFOR4p7cMdW5urGB+9rwH6gepi1K0csihoCeJJVvf5KGjhh4JlGyIziF1Wghr8w1BSQYY6dOp5vaDCHmvyWGtREttT3T8WVvwwapRGHjaJ1e39Vr6abt3i5A+2Rbtfd0Kn36y/3NpgvRPGBauDeOZW2pejWQrjfvvU9W0thRdLritmxyB016vZKd1jUrbXupagPr2LbfndoQfFO69Pj/+e4txjrIAAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=938cef70c34153901404fa0ed401313d^sys_idNOT IN02cdaf70c34153901404fa0ed401316e,2bdfa378c34153901404fa0ed401316b,dcee63f4c34153901404fa0ed401311a"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="AALE - Process Discovered Software">938cef70c34153901404fa0ed401313d</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 03:40:34</sys_created_on>
+        <sys_id>02cdaf70c34153901404fa0ed401316e</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Automated Asset Lifecycle Engine">0b66b4274749cb102124b5f4316d43c8</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 03:53:40</sys_updated_on>
+        <ui_id>58f6615f-a63a-432b-85f6-698f24ebf241</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/91XXU/bMBT9K1WeoyghbSm8IRDSpAESIF4YshzHaa05dmY7/aDqf991nKSlLVDKYGxv9fX9OPf6HMe9n3ss9Y69QdYNQxz1BodhGMdh2O/HBEdJEvdJEibdxPM9gXMKngYnnMJyjHlp11MUDeKj3tEA4dLIHKMQYa2pQZxllMxI5ZwyXXA8u6tjTqxD5/uKAxkxnioqvOP7B98rsIJihirveL62ZWYFRRwnlEOeW4ulc2mB+Tv38SR4sy9boFki4VJLlVosoe/RqaEipVAqw1xT38uxSLGRatZaFMXpleBLw4gJAxkhz4jywv3K8VSzRyg0CG1ERqFBQt1eu0T12JyZjCQj9KowTApncZDdpuRlLi5dK3bgNMMlN83AwVJqyEcLi97CqbFlNyM5uW4KnjNRNVpvckkwb1fYGMWS0lBtT4VymkMilOOiYGKICiXHrAoGLHkw5LAIMi4nUFSzoQgwscADGBYOzsF+VpnvsGK2iwtIA8EAiHE4d+TGr2WpqqmMEeGlrjYUFtrl8hbVrNCv0qJ0Xdf9ITcicNBEscKcQMCY1q0s/J1I3wuX5CBSpMzW1CvMH0lt7P6PEsLT+RzGMxxSFZBSwTRNwIQ2mHOaAprAOi4Wm1LYL8l+cjld7WLXCWwN3jaWWjhPbLVwog8QDgD/S9Ixqvx6ynlNC67hVwRBDl+kQ2958loqg9zkVhSxSe+9uXrOKE+fXO07gGuCryztOsnsObw1VTNbY+2OP/iP7vh3EjVLkZsQE5yJ6qMICaHMF2Zw+PKFdrTGiIoIS/5WNqzJJo9xx8jO4/43b3WuDZN3ANkE3gCizq1DuQV4c+c26WsSxx9A4vjgbSQGCt3P2z7a+W0ZdfO6sofY+D9af7zuD3RaCYgWD60ITverGb215oGtuabS+E0yXeWY2zl7hmp/+MX2yXL2bcERhNb1kJMtmrB0SM2yeuOVSjPB/Oe2/ZpdrZqq9t79+uu+qMJ+tFQcaAApquGoVp9/ETxANi+KyHfm/e6Jb8LQYTW8XSE2kRd42rluMW4FXl8WrK1Rc7r7Ia+zz/jkNUewVUfNSfwTf3z2JfPDb7XvxVPBDwAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=02cdaf70c34153901404fa0ed401316e"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Multiple Records">9daf2a72c75100105312134c95c26073</action_type>
+        <action_type_parent display_value="Update Multiple Records">c40e2632c75100105312134c95c260f6</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="AALE - Process Discovered Software">938cef70c34153901404fa0ed401313d</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>9edcdad7-eab1-4901-a49f-e384ae7d9a53</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 03:49:41</sys_created_on>
+        <sys_id>2bdfa378c34153901404fa0ed401316b</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Automated Asset Lifecycle Engine">0b66b4274749cb102124b5f4316d43c8</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 03:53:41</sys_updated_on>
+        <ui_id>862d1022-61a9-4e13-8786-3230f13d9442</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/92YW2+jOBSA/0rEc8jaYAj0bTRVpZVmp9JOd166FTrYprHkQAZM27Tqf99jLklIekmziUYzb+HYPvcPH3L95CjhnDmBgMyDqcenASWEksCnHvUZjwPuhWTKnLGTw1ziTgOplknzMHbuQNdW+JDQyI+DOEqgNsUcEpJAVUmTaJVJvuTabhaqWmhYfu/OfLIbRl82NvCZ0qKUuXN2fTN2FlCiESNL5+xpa8ksFzLRkEqNeq6sQ6OvrUP7BjM4/Epw1sq2rCiFdYiOHflgZC4k2stAV3LszCEXYIpy6ZyZskZBKUFc5nq52jFTuUGFqGYm9aL9NYeHSj2inYjYE5nEILls11aPSZe6VsxnheLycmFUkbeSxsVusdD1PP/ahmOTLjOotemTjpK6Qn1yYZ237nS+Zd9mxf3fvcELlTdxdou64KBXT2BMqdLayMpWplZXmKcvLxVDajlHG8kcFguV3yaLsrhTjV50cz651fgwyXRxj/5U6jafALcxTTCNMLlA+Xkj/g6lsmr/QjV4eNyZ3C5Nrf7J1Y9a/mlbgKXEj8KUuVkWM5f5nLoxC5mbBkCEnKZBlvrOc5Pi5Edtg2uT1aUlaTOLGypeqoX5hI7dyS4Dz+MOGhG/2Wew7ite5ELZ2KoNaGZFZez6vzUhvnh6wqze3spywusSi2AmKq8MaC0FejOxG5+fdyk6TMlhpH3ejGLfDLx4+KW0dLgNZB1u3vFxY4T8JOBab4/E2yCrJ+dtUJsBb7FPGKFh6qZR7LuMceECD8CNIiDc9+M0FeG7vG3g/A558Zt9F3nrFsuU1CJpkNtkb3UvJYiH6eixzti8lfJOyftd1vY7dOAtJudoyshRa2y8d5y9ggsbaPVq4P1l1plpF9aE+ccnLAx+D8R2KnP6a227SAPUOI0YJSJ2qaCRyyjgrRZmEd50U+GFKReMRUdETZIsCmLAFvS83RYk03XHVUVpkrZWG6TtYnQwI02LDya9PZzrD1/aRh+ly9f87QBpsRlOe+xtODrJrzHuHRWNQUFOjsWgNMNpL+JBnPncZSGN7e1DXbxwIpfyMORTIWmWpUdEAt7uOrHVYk1nrYFoZFDxXTBgZIrR4+HjWdMoPRp7ONkf/IYeja5aL19wvB/MevUdFcEJqPC9j1GBPXn9tIpjlb8XUt05TWwR+/2Pdj9s78fu3DhAn29WVH0+zCb9qE3P2tzC3v8Q95s91q6cv9JqJ/0aXHXk6SfT3tJwKpVRiJMpuNTnsb0qCU6lceaGhIcppFEUCva/vwJDbxqSNAYEDdgOaBCsoUqSKueJKFBzBkqj+kSWZVFudAPZfSs01g6fK/F9/8dFp2Jff/vD50Vuh1xvakbW4VGRj3qH3w+pe22kRaEl5OvuDk/w3mC/x58nm7U6OTLrwgyYCadBFEoPXI/h9xvD7nBTybmLLeNnIYkp8ejBzNz8B/ZD/8RwFAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=2bdfa378c34153901404fa0ed401316b"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Evaluate Software Policy">4201a1d8c3c9db501404fa0ed4013195</action_type>
+        <action_type_parent display_value="Evaluate Software Policy">01be51d0c3c9db501404fa0ed401315f</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="AALE - Process Discovered Software">938cef70c34153901404fa0ed401313d</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>1025f3ae-53a1-4c0b-8c70-04d2c8d5efb4</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 03:45:22</sys_created_on>
+        <sys_id>dcee63f4c34153901404fa0ed401311a</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Automated Asset Lifecycle Engine">0b66b4274749cb102124b5f4316d43c8</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 03:53:40</sys_updated_on>
+        <ui_id>c40c369c-e668-4a18-b92f-a4af29a0cf32</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/41S0WrcMBD8laJnn7Fjl7PvrVACgTaBps1LCGYtrW2BLCmydJfrcf/ele07QqC0b9bs7uzMrJ9PTAq2YxyzHHJR8YLXov2c5WVWdpChKLO8yOuaJUzDiNQ5mc4fwGEzvxO2BxUifjp5J/seXcqDc6h9GhvOZ2oRcrIKjk//7uSDVIIgtnt+SZgFRwWPju1OH0r+aLFR0KIiwkfi0z2N/6+V6+Dq5dP94uUvFuOyCF/WGCeipjxh+OZRC6S1HagJEzaCFuCNO7Kdd4EAhyAetDpeOwapPZERzYDKLl8jvE3yN+2osiyLMx2SU45L9fps1iAXmA9GcnywXhq9IB5atc5wo8Ko7xc/8QTYQVD+cgJCwkR8aKP8KGhV1z0O5vDjsvBW6tnpWlSGg7q+wFMebfA4xfME+ZNS+vbxIqhwJP5mBGsJaawzezlzksQx7RU90k6ZA2mZZK9T4NFPSiFCekv41xl+Aiejue9EQ8PJuu79UYL8peVrwLv4D9RdBkXd5hu+5dtNuRXVpqo43yC2bVGUWGJxw85ztM1riKaWkNY4miVRapi4k9Z/IVF7XJ2fX/4ADf9hpjUDAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=dcee63f4c34153901404fa0ed401311a"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=938cef70c34153901404fa0ed401313d"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=938cef70c34153901404fa0ed401313d^sys_idNOT IN439f67f0c34153901404fa0ed4013124,d98ee3b4c34153901404fa0ed4013178"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">0ec073f8c34153901404fa0ed40131f7</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="AALE - Process Discovered Software">938cef70c34153901404fa0ed401313d</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id>1025f3ae-53a1-4c0b-8c70-04d2c8d5efb4</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 03:48:34</sys_created_on>
+        <sys_id>439f67f0c34153901404fa0ed4013124</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Automated Asset Lifecycle Engine">0b66b4274749cb102124b5f4316d43c8</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 03:53:41</sys_updated_on>
+        <ui_id>9edcdad7-eab1-4901-a49f-e384ae7d9a53</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Vy27bMBD8lYJnWaAkW7B9C1oEKNA2QBPk0gbCiqRsohSpkpQd1/C/d6mHbSQOmj6OvZFD7e7MeBbeE9P6pvXuzlw5J1eaLL88RETqgOF5TyQnS1JRqJIFS1iW5llKaTqfJmWelUnKMxCQkYhoqAV+yYzm0kujiw6IyAZUGx7wyKVrFOzuTwhbS8WtGKY2YLHGC0uW+ydPfteIQkEpFBbeeiv1Cstfy20sfDuSe/OhQ15mHeYh7sZJxvJAK6EREY9eaC5wdAXKiYjUoDl4Y3dHxArgN1qdgLXUvle8FqrpTzU8OvkDp6SzWSipBKplgzHHazGYNvplJBM3TaDaIx5KNZppVFvrT72iYLeooFX+zO7WYT/RBPqBz0Cuul2b7edx4LXUndThURkG6ngDj4aUrRcu/ERCiRobFTU0DdpUNNZsZFeMXOp4pfASV8pscWjIVgwsEI/RLYivEX/XwfdgZVDxEdtgcU+zBCdZ0eUQ23mLEg6dLcX3NhDqBQ5Sit4N/MAxKxt/hXM2YmB9iIYQL2BWzRI6uxyUaX4hDmf53e/ZlLIsX7CJyPP5ZArJfFIu0moCU6jSBVBWZWns1qZVvKgUrA6Hry2lGe/IP0v/X/f7F7vzCkue7c5lm15YmPQXCxO0/Pa+UEr/L8z5wkhX9MEftHXD/3hfHkLo+wmuTxAXTDokchew9+N/Q3jYYRQkO4e2xn4LEk7Y4SfdkvCTZQYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">8ec073f8c34153901404fa0ed40131f3</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="AALE - Process Discovered Software">938cef70c34153901404fa0ed401313d</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 03:43:48</sys_created_on>
+        <sys_id>d98ee3b4c34153901404fa0ed4013178</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Automated Asset Lifecycle Engine">0b66b4274749cb102124b5f4316d43c8</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 03:53:40</sys_updated_on>
+        <ui_id>1025f3ae-53a1-4c0b-8c70-04d2c8d5efb4</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXWvbMBT9K0PPjvFHbJK8lY7CYFthLX3ZirmWpURMljxJTpqZ/Pdd+SMJa8q6sse9GOnIV+fc43NxR3TrmtbZe31lrVgrsvr6GBChPIbrjoiKrAiPgMdLGtM0ydMkipLFPC7ztIyTKgUGKQmIgprhm1SrSjihVdEDAdmCbP0BLithGwn7hxNCN0JWho2sDRisccyQVffbkds3rJBQMomFd84Itcby12qbCq8nce8+9sjLqj0f4nZi0qbysuIoIOzJMVUxpOYgLQtIDaoCp83+iBgG1a2SJ2AjlBs63jDZDKsanqz4iSxJlvkSzrBbOhpz3BajaZNfWlB223ipA+KglJOZWra1+jx05O1mHFrpzuxuLd7HGi/f6xnF8buN3n2ZCG+E6lsdD6WmII87cGhI2Tpm/SdiktV4UVFD06BNRWP0VvTFqKUO1xI3IZd6h6Q+WyFQLzxEtyC8Qfx9Dz+AEb6LT3gNFg8yS7CCFn0O8TpnsIVDb0vxo/WChgbHVorBDXzBUiMad4U8WzaqPgRjiJeQ8SyOsstBmecX4nCW367LFjzP44zPIE9hNk+TcrbIeD7LlwuezFmJjzi81q1yh8O3NorSKn4e+rde8y8m5RUGPJuUy6a8MB7JH8bDf8a/no4oiv6Px/l4CFsMMR9768nfPB2PPuIDgx0SVDEqLAq599iH6U/gD/YYBUHPoZ02330LJ+zwC1tzdCZTBgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=938cef70c34153901404fa0ed401313d"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=938cef70c34153901404fa0ed401313d"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_938cef70c34153901404fa0ed401313d"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_938cef70c34153901404fa0ed401313d</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 03:35:48</sys_created_on>
+        <sys_id>10bc27b0c34153901404fa0ed40131ed</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Record</sys_name>
+        <sys_package display_value="Automated Asset Lifecycle Engine" source="x_1839598_automa_0">0b66b4274749cb102124b5f4316d43c8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Automated Asset Lifecycle Engine">0b66b4274749cb102124b5f4316d43c8</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_938cef70c34153901404fa0ed401313d_current_en</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 03:35:48</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_938cef70c34153901404fa0ed401313d</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 03:35:48</sys_created_on>
+        <sys_id>98bc27b0c34153901404fa0ed40131d3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Table Name</sys_name>
+        <sys_package display_value="Automated Asset Lifecycle Engine" source="x_1839598_automa_0">0b66b4274749cb102124b5f4316d43c8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Automated Asset Lifecycle Engine">0b66b4274749cb102124b5f4316d43c8</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_938cef70c34153901404fa0ed401313d_table_name_en</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 03:35:48</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_938cef70c34153901404fa0ed401313d"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_938cef70c34153901404fa0ed401313d"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>30000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>aale__process_discovered_software</internal_name>
+        <label_cache>[{"name":"undefined","usedInstances":{"58f6615f-a63a-432b-85f6-698f24ebf241":[null],"862d1022-61a9-4e13-8786-3230f13d9442":[null]}},{"name":"trigger.current.installed_on","label":"Trigger - Record Created➛Software Instance Record➛Installed on","reference":"cmdb_ci","reference_display":"Configuration Item","type":"reference","base_type":"reference","parent_table_name":"cmdb_software_instance","column_name":"installed_on","usedInstances":{"58f6615f-a63a-432b-85f6-698f24ebf241":[null]}},{"name":"trigger.current.installed_on.name","label":"Trigger - Record Created➛Software Instance Record➛Installed on➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"cmdb_ci","column_name":"name","usedInstances":{"58f6615f-a63a-432b-85f6-698f24ebf241":[null,"conditions"],"862d1022-61a9-4e13-8786-3230f13d9442":[null,"conditions"]}},{"name":"58f6615f-a63a-432b-85f6-698f24ebf241.Count","label":"1 - Look Up Records➛Count","reference_display":"Count","type":"integer","base_type":"integer","usedInstances":{"1025f3ae-53a1-4c0b-8c70-04d2c8d5efb4":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"trigger.current.name","label":"Trigger - Record Created➛Software Instance Record➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"cmdb_software_instance","column_name":"name","usedInstances":{"c40c369c-e668-4a18-b92f-a4af29a0cf32":["software_name"]}},{"name":"c40c369c-e668-4a18-b92f-a4af29a0cf32.should_flag","label":"3 - Evaluate Software Policy➛should_flag","reference_display":"should_flag","type":"boolean","base_type":"boolean","usedInstances":{"9edcdad7-eab1-4901-a49f-e384ae7d9a53":["condition"]},"attributes":{"uiTypeLabel":"True/False","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"boolean","uiUniqueId":"c2c9d623-9478-4650-b9ab-1eee4c0ce744"}}]</label_cache>
+        <master>true</master>
+        <name>AALE - Process Discovered Software</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="AALE - Process Discovered Software">938cef70c34153901404fa0ed401313d</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 03:53:41</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>d2c0b3f8c34153901404fa0ed4013186</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Automated Asset Lifecycle Engine">0b66b4274749cb102124b5f4316d43c8</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 03:53:41</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=d2c0b3f8c34153901404fa0ed4013186"/>
+    <sys_variable_value action="delete_multiple" query="document_key=d2c0b3f8c34153901404fa0ed4013186"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=d2c0b3f8c34153901404fa0ed4013186"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=d2c0b3f8c34153901404fa0ed4013186^sys_idNOT IN12c0b3f8c34153901404fa0ed4013188"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>d2c0b3f8c34153901404fa0ed4013186</id>
+        <name>AALE - Process Discovered Software</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 03:53:42</sys_created_on>
+        <sys_id>12c0b3f8c34153901404fa0ed4013188</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 03:53:42</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=12c0b3f8c34153901404fa0ed4013188"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=d2c0b3f8c34153901404fa0ed4013186^sys_idNOT IN1ec0b3f8c34153901404fa0ed4013189,a2c0b3f8c34153901404fa0ed401319e"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="AALE - Process Discovered Software">d2c0b3f8c34153901404fa0ed4013186</model>
+        <model_id>d2c0b3f8c34153901404fa0ed4013186</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_d2c0b3f8c34153901404fa0ed4013186</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 03:53:42</sys_created_on>
+        <sys_id>1ec0b3f8c34153901404fa0ed4013189</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Automated Asset Lifecycle Engine">0b66b4274749cb102124b5f4316d43c8</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 03:53:42</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=1ec0b3f8c34153901404fa0ed4013189"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="AALE - Process Discovered Software">d2c0b3f8c34153901404fa0ed4013186</model>
+        <model_id>d2c0b3f8c34153901404fa0ed4013186</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_d2c0b3f8c34153901404fa0ed4013186</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 03:53:42</sys_created_on>
+        <sys_id>a2c0b3f8c34153901404fa0ed401319e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Automated Asset Lifecycle Engine">0b66b4274749cb102124b5f4316d43c8</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 03:53:42</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=a2c0b3f8c34153901404fa0ed401319e"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=d2c0b3f8c34153901404fa0ed4013186"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=d2c0b3f8c34153901404fa0ed4013186"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=d2c0b3f8c34153901404fa0ed4013186^sys_idNOT IN66c0b3f8c34153901404fa0ed40131d2"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="AALE - Process Discovered Software">d2c0b3f8c34153901404fa0ed4013186</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 03:53:42</sys_created_on>
+        <sys_id>66c0b3f8c34153901404fa0ed40131d2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 03:53:42</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VYXW/iOBT9K1GedqXOKh9QSt9maUdbqdtKwOw+dKvIia8hWmMziZMOO+p/3+t8QEgChQKd9qUqtrHPPT733Gsefpic+MDNS3NMfA7mmRkKBZEgfLyYAw4rPewJMtNzMyIoUTJamJcqSuDMZJGcjWE250ThYkZ4jIMyohCZl/aZmRKewGgR31DcCb+fbVPsaRbT+DmYUd+LJVNPJAIvFLEiItALaBjj1ou/inWjYolxs1oSTENOIxDm5cPjmTknER6h9PE/alMK4/HWgjXu8qhCjS5gAek7YAWu7TqOZTkXHds/d33boS4By8J1daZq0agWwlZUwHcFggJdstTgMgJC7wVfLFdM8Spy3qbA5/l/M/I9Dv/Dcy4s/Q0GGF8A+dzyo1fwlg8HUxkGcD9XoRT5SI44n5Q8mYm7PBLNODCScFUyjiNJjPvBXIPXcApsbDSVT8PywC+hyOIsJrkMCF9+IkpFoZ8oiPWlsJDj9Xg5S7FMogz98HpwP7zy/v48HvxxPfSG16Px8GYwvr4yn7O4vG+J3jFHWGDx8nCelzL5EgLXV1lwHwdROFefAxWmpTafz1Z6H0hBw4yThuaDcipe13wZ+zbRW9ZG2QeVE0vpZ2LnHChG8xvGEcgUokVBzD+JZbl0BFGKF3gnn14t90E1oEzu5+eEUCAb5O6zityrRLVEolo4q5KxTfjFyH7K71jWT9J+4Xmvlf5MUuBXq+1MnJxMMBlCMU+U5u2JCBV7SnqEUq/CqF6KmF7KhTy2ZkK8nAxRInALb3lXzZTIiFwyehvGGMADpvMIviX5NXxCl2MledkJuJzdFicME2FIvGP8YwRJhNwpo3ROdjMjk4Jy3JBDoCp6YV/j6qc/wzgOxaQSxCYMGWcNCMvTUYZGGXAOJT4Qy+Mx3aJ5JWmN21p1fL07lHebOYNtM+YDc6ye9gXbcn1mWz2rSxh1LStwKs7QhLgRu6rJ6MQOsZ8/xJmU+Q5KrV9BEYZVzaWdZJaua7SkQ0uosKHBcaDZR4LmaGg1O3X38tOlbPPhq3X1bgvtyC0IoaluHumutqoX7OCfjMsntPLDvdMnwb+TSCaC1t1LH2GEwlitMH4p6Pz1dD7KZATb8ayveE8OurqUUtZELE7mnS6z/T50wELLdNEt/W6/7wfEYax33gPHrnnnClwr4g/mmS+IM21T9yb/bBVW2qbHPZzzAIANF90b4OH+WQi31T3zuY/hk09TEB5CjTyunbBhlxMeUijnjusGjaPTVf4fyxFui6D06eyiH3TtXi/o4QsL/YB1wCd2x+mSfu/cvejW/KABbxt01cLWG7+74kWcQdrgFV/zqff1+8MpRR2DUrqYHdwBCGyesy1Ifmal7Or7MjIHkpFxJ8Wnm9U6YwRYTbNX+YlagV1A6Ws33hSVL9W00Zogkt9xfA2Jbng3cPbu3n41RaXrsZ7o7Qedi26fue1+xfptfrWCuBn8B+pkdsyvdGOmtrU0u+ZH2ppmG3uQV0i8JqNqc7KlezoWKfbRSXFOR4p7cMdW5urGB+9rwH6gepi1K0csihoCeJJVvf5KGjhh4JlGyIziF1Wghr8w1BSQYY6dOp5vaDCHmvyWGtREttT3T8WVvwwapRGHjaJ1e39Vr6abt3i5A+2Rbtfd0Kn36y/3NpgvRPGBauDeOZW2pejWQrjfvvU9W0thRdLritmxyB016vZKd1jUrbXupagPr2LbfndoQfFO69Pj/+e4txjrIAAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=d2c0b3f8c34153901404fa0ed4013186^sys_idNOT IN22c0b3f8c34153901404fa0ed40131d0,a6c0b3f8c34153901404fa0ed40131b4,aac0b3f8c34153901404fa0ed40131b5"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Multiple Records">9daf2a72c75100105312134c95c26073</action_type>
+        <action_type_parent display_value="Update Multiple Records">c40e2632c75100105312134c95c260f6</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>9daf2a72c75100105312134c95c26073</compiled_snapshot>
+        <display_text/>
+        <flow display_value="AALE - Process Discovered Software">d2c0b3f8c34153901404fa0ed4013186</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>9edcdad7-eab1-4901-a49f-e384ae7d9a53</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 03:53:42</sys_created_on>
+        <sys_id>22c0b3f8c34153901404fa0ed40131d0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Automated Asset Lifecycle Engine">0b66b4274749cb102124b5f4316d43c8</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 03:53:42</sys_updated_on>
+        <ui_id>862d1022-61a9-4e13-8786-3230f13d9442</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+WX32+jOBDH/5WI55CzwRDo26pVpZN6W+na68veCg22aSw5kAXTNo3yv58NJiE/2k32kkq7+xbGY/s74/nYky8LRzDnwgkYZB6MPToOMEIYBT72sE9oHFAvRGPiDJ0cplx7KkglT5qPofMEsjbGlwRHfhzEUQK1KqaQoASqiqtEiozTOZXGmYlqJmH+YOd8Mg6Dm54DnQjJSp47F1++Dp0ZlHoTxUvnYrE1dKhkCSmX2vXeaH4jBDWf7bXd9OcOPrcDRcmMHjx0+IviOeNaSAay4kNnCjkDVZRz50KVtTaUHNhtLucrj4nIlV5QLzPhctb+msJLJV61gAiZGRnXMVLejq0+E5u51pxdgYI7vQdVdWld6aQQlFdtdhjPoJbqsm9rHW5nShR5O6UJ2M4uZD3NP7fJcVYLdAelLXWlRfCZidjEYAPK7ibF89+dymuRN8mxg7KgIFdfoFQp0loZPQunFvd7st5a9+adSz7VOydTmM1E/pjMyuJJNLtp8dPRo9Qfo0wWz1plJR7zEVAT6UifCIyutf2qMT9AKcyyf+ll9GSz5T+5+FbzP01BkRT5UZgSN8ti4hKfYjcmIXHTABDj4zTIUt9ZDp1qXl1KXd7rhOmTSr7VJtw2fTZRSZtrM4WWYqY+aVFP3OZkObTosfjdOoZ13dIiZ8LEVfXQmxSVMuP/1gj5bLHQeX585OWI1qU+FjUSeaVASs60mpFxXC53WfyxRY7j9YA4O14v+4HuC95Cu2O72beAhdY7PbQEoZ8J2zbE/0/tRto3qd1I/IdQG/uIIBymbhrFvksIZS7QANwoAkR9P05TFv4Atb2b6Tv8xu/WdeStSzgTXLKkAbdP8OqNTDRkyjJoxJiclfxJ8OddYg+bdByhB0TSEXptQqneDK17VPlUa1a8Hdh+WO3g4MEOWk7903MaBr8nqDv533pit0/gQ4ClOCIYsdjFDEcuwaBf2DCL9Ks7Zl6YUkZIdFZgOcqiIAZd5p63W+ZovK7qqihV0p5ej9ddGI8m7QAJHWm3hopBOn9LlUWtBXBP/9qQutW/kvcRs5ZfuIE9FWAbWd+EayPvH9O/RjSIM5+6JMSxeQmxqx+/yMU0DOmYcZxl6VnBgvermm2VcFO5a6waG1R0Fy8YqGLwejRkB8jpILvTew/uWz17JHbtZlOD261mZ7RsBWdgy/dOw9ZiFfAqpXuybwNB5lw7/1fjD9v+ulh7E/ByH7tH7YmP3dNb7t4N/lGXQ7/s2pGrN6rvXH+CV2W11Up35o9po3kU6lYaXOzT2LzKSLfRceaGiIYppFEUMnKGP7+hNw5RGoNmFMgOoxCseUySKqcJK/TKGQipl094WRZlrz7Q7tXR7Hb0zXGAqq5Ir4rc9N7eWA2MrEGRDzpZ3xdu75W0KCSHfOtiuddv1B/XVr8t9/AMlwv5mR7uk0G3zvlWT9zP+oeQF46DKOQeuB7Rf1uJrjU35ZS6ugD9LEQxRh4+IXlf/wOezjkP8xUAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=22c0b3f8c34153901404fa0ed40131d0"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="AALE - Process Discovered Software">d2c0b3f8c34153901404fa0ed4013186</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 03:53:42</sys_created_on>
+        <sys_id>a6c0b3f8c34153901404fa0ed40131b4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Automated Asset Lifecycle Engine">0b66b4274749cb102124b5f4316d43c8</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 03:53:42</sys_updated_on>
+        <ui_id>58f6615f-a63a-432b-85f6-698f24ebf241</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VX227iMBD9FZRnFCUNUNq3qlWllXqR2qov3cpyHAesdZys7UAp4t93HDshgrQLK5Ba7Ruei31m5hzHvCw9lnjn3jgdBAEOh+PTIIiiIBiNIoLDOI5GJA7iQez1PYEzCpEax5zCcoZ5adZvKBxHZ8OzMcKlzjOMAoSVohpxllKyIFVwwlTB8eLZ5VyYgN5NK4BMGU8kFd75y2vfK7CEwzSV3vlyw7UrWo5jyiH0ycHdQK8XRbNElc/abtppvTvryGVioAR9j75pKhIKGFLMFe17GRYJ1rlcNBZJcXIv+NowZULDjrDPlPLC/srwm2LvgGAcmIyUQn2EWl+zRK5r1pxeYY0ftSyJLqULJdOcEapsZxKa4pLry7bNBtwXmuXCptgG2Oycl5m4s43xmg3qIYGlVACCFqZkU4MrKH2c5vOHGuU1E1V3nJPnBPNmhbWWLC61wbP0KKcZbIQyXBRMTFAh8xmrkgFL5k84LPyU53M4VLGJ8DExwH3oMPavwX5VmZ+xZKaKW9gGkgEQ48AVZIep8lJWrZwhwktVOSQWyu7lrfqeWqhLDhxdVw4tR79Lg9v2wVWMbNNMCpGs0BewxYy64lb9naQzDNbkI7lImEGhWvqZ5kob/88S0pPlEho2mVDpk1JCf7XPhNKYc5oAGt8Erlbbgvq3TQ4puqrOWnSX7UK7infy27LddG3g5BceQX5Q0XcSIBz+9fS3v6JsC/4iK3L6Kd2Ga2apXGpke9nS1bZI9mb8DhBqxt8bjvbixUeoHOFTRnnS9b25No6N783J//69+ZJ0B0AJsnNkgjNRPSMA6LF0EHx+7Z5tMK4i2loFlQ0rsq0G3NN5731vTewAp9bEI5zde7J4OiDW34CKMpv3f210UoiOIIXo5DBSWDYFNy3t6H79hjRzrePfTTzejAcythLCVZfU9joz3PfMk9W2lKO9tNymnfVcfcC+Az8xP9Bm/5iXwRRS3XnIKhnNWTKhen16HZXkeo75ry6/YxyqB1WVd4Tn6uBTAY/CtVhBKUhSBcNrv1dDeDJt3yZh35r3u0x2wFK34xa/9R4aMJ0I3YUCmqeTajbtG+VHY3UkHxzlOfllv6712DrVWE/vW/zfO5wkXv8AqsMFB/4QAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=a6c0b3f8c34153901404fa0ed40131b4"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Evaluate Software Policy">4201a1d8c3c9db501404fa0ed4013195</action_type>
+        <action_type_parent display_value="Evaluate Software Policy">01be51d0c3c9db501404fa0ed401315f</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>4201a1d8c3c9db501404fa0ed4013195</compiled_snapshot>
+        <display_text/>
+        <flow display_value="AALE - Process Discovered Software">d2c0b3f8c34153901404fa0ed4013186</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>1025f3ae-53a1-4c0b-8c70-04d2c8d5efb4</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 03:53:42</sys_created_on>
+        <sys_id>aac0b3f8c34153901404fa0ed40131b5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Automated Asset Lifecycle Engine">0b66b4274749cb102124b5f4316d43c8</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 03:53:42</sys_updated_on>
+        <ui_id>c40c369c-e668-4a18-b92f-a4af29a0cf32</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/41SXWvcMBD8K0XPPmPHLvfxVhIChTaBps1LCGYtrX0CWXb0cRfX3H/v6mRfS0po37yzs7szIz9NTAq2YxyzHHKx4QXfivpjlpdZ2UCGoszyIt9uWcI0dEhM2zfuCAarc52wAygf8GlyRrYtmpR7Y1C7NBBOJ6IIaQcF4+O/mXwvlSCI7Z6eEzaAoYZDw3bTm9b/ilZQoyLqw6z6w11U/Y4ZNw5nmATqdq6/LCsWsDciSMoThq8OtUDS0oCymLAOtADXm5HtnPEEGARxr9V4YeyldrSM1uxRDfGrg1crf9LhTZZlYaZBMsoxdi9lNecY4eYGHJAmz503M5Xve8nRxogENuCVu/4Ti4T7wclexxEHtVqme+U7fReTYZcFy7MR4i2JwCF4Di5mS83Dvj9+W1TeSn2OZ26qnoO6VOAoxNq7oGdiXn5/k3dE/kocFXZ0sepgGAipBtMf5PkKie7SVlGRNqo/kjorW50CDw5TegtIbwm/OcOPYGSw+5XW0HA490PLF4+fw9+0bTIotnW+4mu+XpVrsVltNpyvEOu6KEossbhip4TZ0V4rsPZ3UPRC1YsPNmNsc0BVzDiMcCMH94lEHXDO4vT8C3JbUtd7AwAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=aac0b3f8c34153901404fa0ed40131b5"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=d2c0b3f8c34153901404fa0ed4013186"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=d2c0b3f8c34153901404fa0ed4013186^sys_idNOT IN2ec0b3f8c34153901404fa0ed40131b2,aac0b3f8c34153901404fa0ed40131b0"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">0ec073f8c34153901404fa0ed40131f7</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="AALE - Process Discovered Software">d2c0b3f8c34153901404fa0ed4013186</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id>1025f3ae-53a1-4c0b-8c70-04d2c8d5efb4</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 03:53:42</sys_created_on>
+        <sys_id>2ec0b3f8c34153901404fa0ed40131b2</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 03:53:42</sys_updated_on>
+        <ui_id>9edcdad7-eab1-4901-a49f-e384ae7d9a53</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1V0W6bMBT9lcnPBBlIUNK3KlWlSd0qrVVftgpdjJ1YM5jZJmmG8u+7BkKiNdMadY97s4997z3n4CNaohtXN84+6mtr5aoiV1+fAyIrj+G6JbIgV0RQENGCRSyJ0ySmNJ5PozxN8iguEuCQkIBUUHK8yXRVSCd1lXVAQDagGn+Ay0LaWsHu6YiwtVSF4cPUGgzWOG7IVfvb0VtZKMi5wqvLA40Pdx3yZ35uV3vcOiOr1bC/G7o8HEBtCs8qogHhL45XBUc+ApTlASmhKsBpsxsRw6G4r9QRWMvK9YLXXNX9qoQXK3/i6Hg28yWCo1g2+DJus8GzHhY34ABJNcw1ZrRQS8Ztb1PBBTTKLU+x/sJ97UX3JQ5ydajWqimrz703ZGxw8okaiyR47TV7EYMi8bDW2y8Hlrey6vwZDpVmoMYdOHQxb5zn0xKueImNshLqGr3NaqM3sitGLmW4UrgJhdJbHOrfYwjMEw/RYghvEb/p4Ccw0qv4hG2wuKeZg5Us694utkObONkHxO7sUoG1R5Hobvaj8RR7yYO4rPfHlzAja3eNkzd80LEPhigsYCZmEZ2df4TT9MxTO0lB27IpZUm6YBOepvPJFKL5JF/EYgJTEPECKBNJHNq1blSRCQWr/f5bQ2lSdHJeZejd/S5L4BvEv0rgeUMuiV38l9h5KRenjlL6P3bvjp20WR+WQVs3/B+m7tlHp585es2kRWqPHvt4+E/5gx0+M8lOoa02372oI7b/BQj0fV/xBgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">8ec073f8c34153901404fa0ed40131f3</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="AALE - Process Discovered Software">d2c0b3f8c34153901404fa0ed4013186</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 03:53:42</sys_created_on>
+        <sys_id>aac0b3f8c34153901404fa0ed40131b0</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 03:53:42</sys_updated_on>
+        <ui_id>1025f3ae-53a1-4c0b-8c70-04d2c8d5efb4</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXWvbMBT9K0PPTvBHbJK8lZTCoFthLX3ZirmWpUZMljxLSpqZ/Pdd2Y4T1ow12x73EqQj3XvPOdYhLdHO1s6aB31ljHhWZPn5KSBCeQzXLRElWRIeAo8WNKJJnCVxGMbzWVRkSRHFZQIMEhIQBRXDm1SrUlihVd4BAdmAdP4Al6UwtYTd4xGhayHLhg1Ta2iwxrKGLNufjt7KQkLBJF5dHWi8u+2QX/Ozu9rjxjZCPQ/726HL/QHUTelZRWFA2ItlqmTIh4M0LCAVqBKsbnYj0jAo75Q8AmuhbC94zWTdryp4MeI7jo7T1JdwhmLp4Mu4zQfPephfgwUk5ah1zWihFpSZ3qaScXDSrk6x/sJd7UX3JRYKeajW0lXqY+8NGRucfCJnkASrvWYvYlDE79d6++nA8kaozp/hUGoKctyBRRcLZz2fljDJKmyUV1DX6G1eN3ojumLkUk2fJW6mXOotDvXvcQrUE5+ixTC9Qfy6gx+hEV7FB2yDxT3NAoygefd2sR3axMg+IGZnVhKMOYpEd/NvzlPsJQ/i8t4fX0IbUdsrnLxhg459MERhASlPozA9/whn2ZmndpKCtk3nPMuilE8gS2AyS+JiMk95NskWcx7PWIE/0XSlnbL7/RcXhkkZvY7On7a5LG9vkPoqb+flXxKy+Dch89/14oyFYfg/ZH8dMmHyPhqDtm74P8zYkw9KP3P0mgqD1B489v7wr+QPdvjMBD2Ftrr56kUdsf0PjdJIh98GAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=d2c0b3f8c34153901404fa0ed4013186"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=d2c0b3f8c34153901404fa0ed4013186"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_d2c0b3f8c34153901404fa0ed4013186"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_d2c0b3f8c34153901404fa0ed4013186</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 03:53:42</sys_created_on>
+        <sys_id>9ec0b3f8c34153901404fa0ed4013199</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Record</sys_name>
+        <sys_package display_value="Automated Asset Lifecycle Engine" source="x_1839598_automa_0">0b66b4274749cb102124b5f4316d43c8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Automated Asset Lifecycle Engine">0b66b4274749cb102124b5f4316d43c8</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 03:53:42</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_d2c0b3f8c34153901404fa0ed4013186</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 03:53:42</sys_created_on>
+        <sys_id>a2c0b3f8c34153901404fa0ed40131a5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Table Name</sys_name>
+        <sys_package display_value="Automated Asset Lifecycle Engine" source="x_1839598_automa_0">0b66b4274749cb102124b5f4316d43c8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Automated Asset Lifecycle Engine">0b66b4274749cb102124b5f4316d43c8</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 03:53:42</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_d2c0b3f8c34153901404fa0ed4013186"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_d2c0b3f8c34153901404fa0ed4013186"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>938cef70c34153901404fa0ed401313d</sys_id>
+        <latest_snapshot>d2c0b3f8c34153901404fa0ed4013186</latest_snapshot>
+        <compiler_build/>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=938cef70c34153901404fa0ed401313d^sys_idNOT IN72c0b3f8c34153901404fa0ed40131fa"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan/>
+        <plan_id>938cef70c34153901404fa0ed401313d</plan_id>
+        <snapshot>d2c0b3f8c34153901404fa0ed4013186</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 03:53:43</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>72c0b3f8c34153901404fa0ed40131fa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 03:53:43</sys_updated_on>
+        <trigger display_value="">b6c0b3f8c34153901404fa0ed40131f7</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=938cef70c34153901404fa0ed401313d"/>
+</record_update>
